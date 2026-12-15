@@ -1,30 +1,7 @@
 # Desktop 95
 
-Windows 95 in the browser. It has Explorer, Recycle Bin, Notepad, Calculator, Paint, Minesweeper, Solitaire, an MS-DOS prompt and an AI chat app, plus the boot sound and shutdown screen.
+Windows 95, in your browser. It has Explorer, Notepad, Paint, Minesweeper, Solitaire, a working DOS prompt and the startup sound, plus one thing Windows 95 definitely never had: an AI chat app. You can play with it at https://rafay-desktop-95.robustcreek66.chatgpt.site.
 
-Live: https://rafay-desktop-95.robustcreek66.chatgpt.site
+To run it locally you'll need Node 22.13 or newer, then `npm ci` and `npm run dev`. Your files are saved in the browser, not on your actual disk, so clearing your site data deletes them. The AI chat works with your own API key for any chat-completions provider that allows browser requests, and the key only lives in memory, so it's gone as soon as you refresh.
 
-## Run
-
-Node 22.13+.
-
-```sh
-npm ci
-npm run dev -- --port 5173
-npm test
-npm run build
-```
-
-The desktop itself is plain JS in `public/`. Vinext handles the server routes and hosting.
-
-## Notes
-
-- Files are saved in browser storage, not on your disk. Clearing site data deletes them, so use Save As for anything you want to keep.
-- Type `HELP` in the DOS prompt. It works on the same files as Explorer.
-- AI Chat works with any chat-completions API that allows browser requests (CORS). Enter the endpoint, model and key under Connection. The key stays in memory only and is gone on refresh. Requests go straight from your browser to the provider, billed to you.
-
-## Credits
-
-Icons and sound effects are original. Fonts are from [98.css](https://github.com/jdan/98.css) (license in `public/fonts/LICENSE.txt`). The startup sound is Microsoft's, from [here](https://cs.gettysburg.edu/~duncjo01/archive/icons/OEM/windows/Windows%2095/noise/mssound.wav).
-
-Not affiliated with Microsoft or Win95GPT.
+The fonts are from [98.css](https://github.com/jdan/98.css) and the startup sound belongs to Microsoft. This isn't affiliated with Microsoft or Win95GPT.
